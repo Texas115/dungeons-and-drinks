@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "style": "hand-painted-tavern-cartoon",
+  "backgrounds": {
+    "bosque": {
+      "label": "Bosque encantado",
+      "layers": ["cielo", "arboles_lejanos", "arboles_medios", "raices_primer_plano", "luciernagas"],
+      "tint": "rgba(38, 66, 48, 0.16)",
+      "maxParallaxPx": 12
+    },
+    "cueva": {
+      "label": "Cueva de cristal",
+      "layers": ["fondo_caverna", "arcos_lejanos", "estalactitas", "cristales_antorchas", "niebla_baja"],
+      "tint": "rgba(36, 48, 68, 0.18)",
+      "maxParallaxPx": 12
+    },
+    "taberna": {
+      "label": "Taberna en ruinas",
+      "layers": ["muro_piedra", "vigas_chimenea", "barriles_fondo", "mesas_primer_plano", "brasas"],
+      "tint": "rgba(74, 42, 22, 0.16)",
+      "maxParallaxPx": 12
+    }
+  },
+  "characters": {
+    "headAnchor": { "cx": 60, "cy": 34, "rx": 18, "ry": 20 },
+    "bodies": ["humano", "enano", "elfo", "mediano", "orco", "tiefling"],
+    "outfits": ["bardo", "mago", "guerrero", "picaro", "clerigo", "barbaro", "tabernero", "trovador"],
+    "palettes": ["bosque", "carmesi", "marino", "ocre", "ciruela", "ceniza", "bronce", "musgo"],
+    "extras": ["ninguno", "barba", "cuernos", "trenza", "sombrero", "corona"],
+    "handItems": ["jarra", "espada", "libro", "laud", "baston", "daga"]
+  },
+  "creatures": {
+    "monsterScale": 1.0,
+    "bossScale": 1.65,
+    "overheadHpOffsetY": -18
+  }
+}
